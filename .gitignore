@@ -1,0 +1,10 @@
+# .gitignore at project root
+node_modules/
+client/node_modules/
+server/node_modules/
+dist/
+build/
+.cache/
+*.log
+.env
+.env.*
